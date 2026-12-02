@@ -21,8 +21,8 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{68e0dda5-1267-490a-9127-10bb5a5198f9}</ProjectGuid>
-    <RootNamespace>srtvecdic</RootNamespace>
+    <ProjectGuid>{944b8174-54fd-47b5-b1df-ea297eb7f7cb}</ProjectGuid>
+    <RootNamespace>strvecdic</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -139,7 +139,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="srt_vec_dic.cpp" />
+    <ClCompile Include="str_vec_dic.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
